@@ -1,6 +1,6 @@
 # PRXShield (macOS)
 
-<img width="800" height="900" alt="Screen Shot 2026-12-13 at 11 18 37 PM" src="https://github.com/user-attachments/assets/57f2b563-e0ff-48fa-a07c-d5ec4cf7e9df" />
+<img width="1145" height="1006" alt="Screen Shot 2026-12-13 at 11 18 37 PM" src="https://github.com/user-attachments/assets/57f2b563-e0ff-48fa-a07c-d5ec4cf7e9df" />
 
 A lightweight native macOS antivirus / antimalware app powered by the open-source **PRX-SD** (`openprx/prx-sd`) Rust detection engine.
 
